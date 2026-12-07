@@ -7,3 +7,5 @@ dblmcvbl
 Adding thus line to master
 
 Added to test 'fetch'
+
+Added this on 'local'
