@@ -5,3 +5,5 @@ and a final project
 should be great
 dblmcvbl 
 Adding thus line to master
+
+Added to test 'fetch'
