@@ -1,5 +1,6 @@
 This is the course to learn Agents
 with 20 sessions
+and a final project
 and a final project 
 should be great
 dblmcvbl 
